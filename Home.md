@@ -1,14 +1,14 @@
 ## Project deadlines
 
-19 September: [1st iteration] (https://github.com/rasmussaks/aken-ajalukku/wiki/1st-iteration)
-10 October: 2nd iteration
-7 November: 3rd iteration
-5 December: 4th iteration
+1. [1st iteration] (https://github.com/rasmussaks/aken-ajalukku/wiki/1st-iteration) 19 September
+2. 2nd iteration 10 October
+3. 3rd iteration 7 November
+4. 4th iteration 5 December
 
 ## Other deadlines
 
-9 October: Intermediate demo day
-12 November: Select a project to peer-review
-21 November: Peer reviews due
-5 December: Peer-review responses due
-14 December: Final Demo Day
+1. Intermediate demo day 9 October
+2. Select a project to peer-review 12 November
+3. Peer reviews due 21 November
+4. Peer-review responses due 5 December
+5. Final Demo Day 14 December
