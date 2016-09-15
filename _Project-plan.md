@@ -35,6 +35,7 @@ We are going to demo our product before each deadline to get client feedback. We
 Janek will be assigning the tasks, but everyone can assign tasks to themselves.
 The assignee doesn’t have to be the implementer, they will only be res	ponsible for the tasks to be done.
 The tests will be written in order to test the system.
+The code will be reviewed before the deadline of the third iteration.
 
 * **When do you consider something ready to be published to the customer for review**
 Whenever something is “presentable”, which means we can run it at least once without crashing. That way we will get instant feedback for that implementation.
