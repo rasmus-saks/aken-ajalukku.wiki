@@ -7,7 +7,7 @@
 
 ## Other deadlines
 
-1. Intermediate demo day 9 October
+1. Intermediate demo day 19 October
 2. Select a project to peer-review 12 November
 3. Peer reviews due 21 November
 4. Peer-review responses due 5 December
