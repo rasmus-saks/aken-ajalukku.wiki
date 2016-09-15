@@ -1,0 +1,29 @@
+# Content management system
+
+The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys.
+
+## Functional requirements
+1. The admin can add, edit and delete PoIs
+  * The admin can mark the location of a PoI on an interactive map
+  * Deleting can be done from both the list of PoIs and the individual PoI detail screen
+2. The admin can group up multiple PoIs in an ordered list to create a journey
+3.The admin can add, edit and delete journeys
+  * Deleting can be done from both the list of journeys and the individual journey detail screen
+
+
+# Mobile app
+
+## Functional requirements
+1. When the app is launched for the first time, a tutorial is shown
+2. The user can see a map containing points of interest (PoIs) and use it to navigate to them
+  * The user must be close to a PoI to open its detailed view showing its title, description and video
+  * The user can also share and leave feedback about the PoI in the detailed view
+  * If the user is not close enough to the PoI, they can only see its title on the map screen
+  * The user receives a notification when they are near a PoI
+3. The user can open a settings menu
+  * In the settings menu, the user can enable WiFi-only downloads, change the app’s language and enable or disable notifications
+4. The user can see a list of journeys
+  * The user can access a detailed view of any journey
+  * The detailed view shows the length, title, description and a map of the journey
+  * The user can start the journey from the detailed journey view
+  * The user can pre-load the data (title, description, video) of all PoIs in a journey
