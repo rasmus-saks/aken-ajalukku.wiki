@@ -1,6 +1,6 @@
 1. [Project overview](https://github.com/rasmussaks/aken-ajalukku/wiki/_Project-overview)
 2. [Functional requirements] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Functional-requirements)
-3. [Non-functional requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/_Non--functional-requirements) and [Initial architectural choices](https://github.com/rasmussaks/aken-ajalukku/wiki/_Initial-architectural-choices)
+3. [Non-functional requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/_Non-functional-requirements) and [Initial architectural choices](https://github.com/rasmussaks/aken-ajalukku/wiki/_Initial-architectural-choices)
 4. [Project plan](https://github.com/rasmussaks/aken-ajalukku/wiki/_Project-plan) and [All estimated tasks](https://github.com/rasmussaks/aken-ajalukku/wiki/_All-estimated-tasks)
 5. [Collaboration Infrastructure - VCS](https://github.com/rasmussaks/aken-ajalukku/wiki/_Collaboration_infrastructure-VCS)
 6. [Collaboration Infrastructure - Wiki](https://github.com/rasmussaks/aken-ajalukku/wiki/_Collaboration_infrastructure-Wiki)
