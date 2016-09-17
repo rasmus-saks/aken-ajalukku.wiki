@@ -33,7 +33,7 @@ We are going to demo our product before each deadline to get client feedback. We
 
 * **How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)**
 Janek will be assigning the tasks, but everyone can assign tasks to themselves.
-The assignee doesn’t have to be the implementer, they will only be res	ponsible for the tasks to be done.
+The assignee doesn’t have to be the implementer, they will only be responsible for the tasks to be done.
 The tests will be written in order to test the system.
 The code will be reviewed before the deadline of the third iteration.
 
