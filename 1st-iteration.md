@@ -6,3 +6,4 @@
 6. [Collaboration Infrastructure - VCS](https://github.com/rasmussaks/aken-ajalukku/wiki/_Collaboration_infrastructure-VCS)
 7. [Collaboration Infrastructure - Wiki](https://github.com/rasmussaks/aken-ajalukku/wiki/_Collaboration_infrastructure-Wiki)
 8. [Collaboration Infrastructure - Issue Tracker](https://github.com/rasmussaks/aken-ajalukku/wiki/_Collaboration-infrastructure-Issue-Tracker)
+9. [Interactive Android app prototype](https://invis.io/N68MZ2RA9#/189577326_Prototype_1)
