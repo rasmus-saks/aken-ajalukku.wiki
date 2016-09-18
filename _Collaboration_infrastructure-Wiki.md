@@ -5,6 +5,6 @@
 3. We have detailed the app workflow
   * [Interactive Android app prototype](https://invis.io/N68MZ2RA9#/189577326_Prototype_1)
 4. Links between detailed requirements and tasks in issue tracker are present.
-5. A summary of the first customer meeting are in the Wiki
+5. A summary of the first customer meeting is in the Wiki
   * [Client meetings - 05.09 First meeting](https://github.com/rasmussaks/aken-ajalukku/wiki/Client-meeting#0509-first-meeting)
 5. The mentor is be able to access the wiki in read-only mode.
