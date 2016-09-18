@@ -13,6 +13,9 @@ The content management system (CMS) is a webapp meant for the administrators to 
 
 # Mobile app
 
+The Android application is the end user facing application. The purpose of the Android application is to allow the user
+to see points of interest (PoIs) on a map, navigate to them and view more details about them when close enough to their location.
+
 ## Functional requirements
 1. When the app is launched for the first time, a tutorial is shown
 2. The user can see a map containing points of interest (PoIs) and use it to navigate to them
