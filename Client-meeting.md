@@ -1,4 +1,4 @@
-# Customer meetings
+# Client meetings
 
 ## 05.09 First meeting
 
@@ -13,4 +13,3 @@ Topics discussed:
 * Deadlines for several functionalities
 * Choosing server provider
 * Distribution of roles
-* 
