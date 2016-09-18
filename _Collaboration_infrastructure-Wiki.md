@@ -3,5 +3,6 @@
   * [Functional requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/_Functional-requirements)
   * [Non functional requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/_Non-functional-requirements)
 3. We have detailed the app workflow
+  * [Interactive Android app prototype](https://invis.io/N68MZ2RA9#/189577326_Prototype_1)
 4. Links between detailed requirements and tasks in issue tracker are present.
 5. The mentor is be able to access the wiki in read-only mode.
