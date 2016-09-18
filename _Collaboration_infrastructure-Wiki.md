@@ -4,6 +4,7 @@
   * [Non functional requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/_Non-functional-requirements)
 3. We have detailed the app workflow
   * [Interactive Android app prototype](https://invis.io/N68MZ2RA9#/189577326_Prototype_1)
+  * [Interactive CMS prototype](https://invis.io/UZ8MZOMM6)
 4. Links between detailed requirements and tasks in issue tracker are present.
   * [Our issue tracker](https://github.com/rasmussaks/aken-ajalukku/issues)
 5. A summary of the first customer meeting is in the Wiki
