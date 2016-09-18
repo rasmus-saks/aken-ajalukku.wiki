@@ -45,3 +45,7 @@ Meeting and Skype conversations with the customer. End users will be able to lea
 
 * **What is the definition of DONE on a task**
 A task is done when the task has been implemented, tested and got feedback when applicable.
+
+# Scope
+
+All tasks are in the github issue tracker.
