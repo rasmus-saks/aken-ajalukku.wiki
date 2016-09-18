@@ -1,5 +1,3 @@
-# Client meetings
-
 ## 05.09 First meeting
 
 Attendees: Client, Al William, Elina, Janek, Rasmus
