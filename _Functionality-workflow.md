@@ -1,6 +1,6 @@
 Android app
 
-![](http://i.imgur.com/1HnooAW.png)
+![](http://i.imgur.com/W8pciqH.png)
 
 CMS
 
