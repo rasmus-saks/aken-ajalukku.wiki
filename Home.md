@@ -1,3 +1,5 @@
+[Client meeting] (https://github.com/rasmussaks/aken-ajalukku/wiki/Client-meeting)
+
 ## Project deadlines
 
 1. [1st iteration] (https://github.com/rasmussaks/aken-ajalukku/wiki/1st-iteration) 19 September
