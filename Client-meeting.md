@@ -1,3 +1,19 @@
+## 23.09 Second meeting (Skype call)
+
+Attendees: Client, Al William, Elina, Janek, Rasmus
+
+We showed the interactive moch to the client.
+
+Topics discussed:
+
+* The client gave feedback on the mock
+* The application will be developed for Android 4.0 and up
+* The user will choose their location on the map
+* The client will send some videos for testing
+* The client will come up with a name for the application
+* When the user is already on the route, they will see other objects that are not on the route
+
+
 ## 05.09 First meeting
 
 Attendees: Client, Al William, Elina, Janek, Rasmus
