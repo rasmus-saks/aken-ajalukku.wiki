@@ -1,6 +1,7 @@
 * Release notes
 * Build process and deployment
-* Continuos Integration
+* We use [Greenhouse](https://greenhouseci.com/) for our app's CI process.
+The CI process listens to changes on our repository using a webhook, builds the project, reports the results on our Greenhouse project dashboard and then (if no errors are detected) deploys the new version to Google Play Store as an alpha version. The alpha version can only be accessed by our team. This makes it easy for all of us to test new versions as Google Play keeps the app on our phones updated.
 * [Scope and issue tracker](https://github.com/rasmussaks/aken-ajalukku/issues) The scope is set by milestones, the next iteration tasks can be found under the 3rd iteration milestone. 
 * [Detailed requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/_Functional-requirements)
 * [UI wireframes/mockups](https://github.com/rasmussaks/aken-ajalukku/wiki/_Interactive-mockup)
