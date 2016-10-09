@@ -8,8 +8,8 @@ The user needs to be near a PoI
 
 **Main success scenario**
 
-a) The user receives a notification that the device is near a PoI and taps on the notification.
-b) The user is directed to the app and shown the relevant detailed view.
+1. The user receives a notification that the device is near a PoI and taps on the notification.
+2. The user is directed to the app and shown the relevant detailed view.
 
 **Functional requirements covered:**
 
