@@ -20,7 +20,7 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
 
 # Content management system (Nice to have)
 
-The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys. The content management system is not a priority and is considered nice to have by the client. If not implemented, the administrators can still add content via a JSON file.
+The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys. The content management system is not a priority and is considered nice to have by the client. If not implemented, the administrators can still manage content via a JSON file.
 
 ## Functional requirements
 1. The admin can add, edit and delete PoIs
