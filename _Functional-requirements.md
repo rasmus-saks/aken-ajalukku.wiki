@@ -6,17 +6,17 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
 ## Functional requirements
 1. When the app is launched for the first time, a tutorial is shown
 2. The user can see a map containing points of interest (PoIs) and use it to navigate to them
-  2.1 The user must be close to a PoI to open its detailed view showing its title, description and video
-  2.2 The user can also share and leave feedback about the PoI in the detailed view. This is considered nice to have by the client.
-  2.3 If the user is not close enough to the PoI, they can only see its title on the map screen
-  2.4 The user receives a notification when they are near a PoI
+2.1 The user must be close to a PoI to open its detailed view showing its title, description and video
+2.2 The user can also share and leave feedback about the PoI in the detailed view. This is considered nice to have by the client.
+2.3 If the user is not close enough to the PoI, they can only see its title on the map screen
+2.4 The user receives a notification when they are near a PoI
 3. The user can open a settings menu
-  3.1 In the settings menu, the user can enable WiFi-only downloads, change the app’s language and enable or disable notifications
+3.1 In the settings menu, the user can enable WiFi-only downloads, change the app’s language and enable or disable notifications
 4. The user can see a list of journeys
-  4.1 The user can access a detailed view of any journey
-  4.2 The detailed view shows the length, title, description and a map of the journey
-  4.3 The user can start the journey from the detailed journey view
-  4.4 The user can pre-load the data (title, description, video) of all PoIs in a journey
+4.1 The user can access a detailed view of any journey
+4.2 The detailed view shows the length, title, description and a map of the journey
+4.3 The user can start the journey from the detailed journey view
+4.4 The user can pre-load the data (title, description, video) of all PoIs in a journey
 
 # Content management system (Nice to have)
 
