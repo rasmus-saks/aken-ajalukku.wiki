@@ -8,9 +8,9 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
 2. The user can see a map containing points of interest (PoIs) and use it to navigate to them ([Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178))
   1. The user must be close to a PoI to open its detailed view showing its title, description and video (Turquoise marker on [Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) that leads to [POI (close)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273181))
   2. The user can also share and leave feedback about the PoI in the detailed view. _This is considered nice to have by the client._
-  3. If the user is not close enough to the PoI, they can only see its title on the map screen (Red marker on [Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) that leads to [PoI (far)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273182) 
+  3. If the user is not close enough to the PoI, they can see a less detailed view of the marker. (Red marker on [Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) that leads to [PoI (far)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273182) 
   4. The user receives a notification when they are near a PoI. Responding to the notification should open a detailed view of the PoI in question. [Use case for this requirement.](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-notification)
-  5. The user can navigate to the PoI by tapping on the PoI, which creates a path to it
+  5. The user can navigate to the PoI by tapping on the PoI, which creates a path to it.
   6. The user can preload data about a PoI. This allows people to pre-download data in a wifi area.  (As simulated in [PoI(close)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) when clicking on download icon)
   7. The user can not access information about PoIs without an internet connection or preloaded data.
 3. The user can open a settings menu (Settings icon on [Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) that leads to [Settings](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273185))
@@ -20,6 +20,7 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
     1. The detailed view shows the length, title, description and a map of the journey
     2. The user can start the journey from the detailed journey view
     3. The user can pre-load the data (title, description, video) of all PoIs in a journey
+  2. The user can see a started journey on the map and follow it through multiple PoIs.
 
 # Content management system (Nice to have)
 
