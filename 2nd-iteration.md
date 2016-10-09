@@ -1,4 +1,4 @@
-* [Release notes](https://github.com/rasmussaks/aken-ajalukku/wiki/_2nd-iteration-release-notes)
+* [Release notes](https://github.com/rasmussaks/aken-ajalukku/releases/tag/iteration-2)
 * [Build process and deployment](https://github.com/rasmussaks/aken-ajalukku/blob/master/App/README.md#building)
 * We use [Greenhouse](https://greenhouseci.com/) for our app's CI process.
 The CI process listens to changes on our repository using a webhook, builds the project, reports the results on our Greenhouse project dashboard and then (if no errors are detected) deploys the new version to Google Play Store as an alpha version. The alpha version can only be accessed by our team. This makes it easy for all of us to test new versions as Google Play keeps the app on our phones updated.
