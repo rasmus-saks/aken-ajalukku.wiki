@@ -9,9 +9,10 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
   1. The user must be close to a PoI to open its detailed view showing its title, description and video
   2. The user can also share and leave feedback about the PoI in the detailed view. This is considered nice to have by the client.
   3. If the user is not close enough to the PoI, they can only see its title on the map screen
-  4. The user receives a notification when they are near a PoI
+  4. The user receives a notification when they are near a PoI. Responding to the notification should open a detailed view of the PoI in question. [Use case for this requirement.](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-notification)
+  5. The user can navigate to the PoI by tapping on the PoI, which creates a path to it
 3. The user can open a settings menu
-  1. In the settings menu, the user can enable WiFi-only downloads, change the app’s language and enable or disable notifications
+  1. In the settings menu, the user can enable WiFi-only downloads, change the app’s language and enable or disable notifications. Other settings will be added as they become necessary.
 4. The user can see a list of journeys
   1. The user can access a detailed view of any journey
   2. The detailed view shows the length, title, description and a map of the journey
