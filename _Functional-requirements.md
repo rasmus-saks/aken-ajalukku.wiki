@@ -1,3 +1,5 @@
+Please take a look at our [Glossary](https://github.com/rasmussaks/aken-ajalukku/wiki/Glossary)!
+
 # Mobile app
 
 The Android application is the end user facing application. The purpose of the Android application is to allow the user
