@@ -1,16 +1,3 @@
-# Content management system
-
-The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys.
-
-## Functional requirements
-1. The admin can add, edit and delete PoIs
-  * The admin can mark the location of a PoI on an interactive map
-  * Deleting can be done from both the list of PoIs and the individual PoI detail screen
-2. The admin can group up multiple PoIs in an ordered list to create a journey
-3. The admin can add, edit and delete journeys
-  * Deleting can be done from both the list of journeys and the individual journey detail screen
-
-
 # Mobile app
 
 The Android application is the end user facing application. The purpose of the Android application is to allow the user
@@ -30,3 +17,16 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
   * The detailed view shows the length, title, description and a map of the journey
   * The user can start the journey from the detailed journey view
   * The user can pre-load the data (title, description, video) of all PoIs in a journey
+
+# Content management system (Nice to have)
+
+The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys. The content management system is not a priority and is considered nice to have by the client. If not implemented, the administrators can still add content via a JSON file.
+
+## Functional requirements
+1. The admin can add, edit and delete PoIs
+  * The admin can mark the location of a PoI on an interactive map
+  * Deleting can be done from both the list of PoIs and the individual PoI detail screen
+2. The admin can group up multiple PoIs in an ordered list to create a journey
+3. The admin can add, edit and delete journeys
+  * Deleting can be done from both the list of journeys and the individual journey detail screen
+
