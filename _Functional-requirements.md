@@ -23,6 +23,8 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
     2. The user can start the journey from the detailed journey view (Presing "Start Journey" in [Journey Start](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273176) leads to [Journey Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273174))
     3. The user can pre-load the data (title, description, video) of all PoIs in a journey (Works in a fashion similar to download simulated in [PoI(close)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178))
   2. The user can see a started journey on the map and follow it through multiple PoIs to completion. ([Journey Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273174))
+    1. The user can cancel an ongoing journey.
+    2. While on an ongoing journey, the journey map in the journey detailed view is replaced by the image of the next PoI on the journey.
 
 # Content management system (Nice to have)
 
