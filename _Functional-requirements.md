@@ -5,7 +5,7 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
 
 ## Functional requirements
 1. When the app is launched for the first time, a tutorial is shown
-2. The user can see a map (with basic viewing functionality) containing points of interest (PoIs) and use it to navigate to them ([Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178))
+2. The user can see a map (with basic map viewing functionality) containing points of interest (PoIs) and use it to navigate to them ([Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178))
   1. The user must be close to a PoI to open its detail view showing its title, description and video (Turquoise marker on [Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) that leads to [PoI (close)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273181))
     1. When the user clicks on the video, the video starts playing (Pressing video in [PoI (close)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273181) leads to [Media Playing](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273180))
   2. The user can also share and leave feedback about the PoI in the detail view. _This is considered nice to have by the client._
