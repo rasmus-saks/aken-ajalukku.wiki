@@ -2,7 +2,7 @@
 
 Attendees: Client, Al William, Elina, Janek, Rasmus
 
-We showed the interactive moch to the client.
+We showed the interactive mockup to the client.
 
 Topics discussed:
 
