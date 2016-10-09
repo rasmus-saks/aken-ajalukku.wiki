@@ -7,7 +7,7 @@
 
 ## Bugs/missing features
 * The design hasn't been implemented
-* The settings in the menu doesn't actually do anything.
+* The settings in the menu don't actually do anything.
 * The download button doesn't actually do anything.
 * When switching targets often, the interface malfunctions [#36](https://github.com/rasmussaks/aken-ajalukku/issues/36)
 * PoI detail drawer stops sliding up if user taps on it while it is sliding up [#31](https://github.com/rasmussaks/aken-ajalukku/issues/31)
