@@ -1,3 +1,16 @@
+# 14.10
+
+Client decided that the name for the applciation will be "Aken ajalukku/Window to History"
+
+## 06.10 Third meeting (Skype call)
+Attendees: Client, Al William, Elina, Janek, Rasmus
+
+We showed the interactive prototype to the client.
+
+Topics dicussed:
+* The client gave feedback on the interactive prototype
+* The client promised to provide us with a name on 13.10
+
 ## 23.09 Second meeting (Skype call)
 
 Attendees: Client, Al William, Elina, Janek, Rasmus
