@@ -1,0 +1,1 @@
+This page has moved here: [https://github.com/rasmussaks/aken-ajalukku/wiki/Interactive-mockup](https://github.com/rasmussaks/aken-ajalukku/wiki/Interactive-mockup)
