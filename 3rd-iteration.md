@@ -3,4 +3,3 @@
 3. [Automated tests] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Automated-tests)
 4. [Continuous Integration] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Continuous-Integration)
 5. [Requirements] (https://github.com/rasmussaks/aken-ajalukku/wiki/Functional-requirements) 
-6. [Collaboration infrastructure] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Continuous-Integration)
