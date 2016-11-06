@@ -1,8 +1,6 @@
-1. Application
-2. Build process
+1. [Release notes] (https://github.com/rasmussaks/aken-ajalukku/releases/tag/iteration-3)
+2. [Build process] (https://github.com/rasmussaks/aken-ajalukku/blob/master/App/README.md#building)
 3. [Automated tests] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Automated-tests)
-4. CI
-5. [Requirements] (https://github.com/rasmussaks/aken-ajalukku/wiki/Functional-requirements)
-6. Scope
-7. Release notes
-8. Collaboration infrastructure
+4. [Continuous Integration] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Continuous-Integration)
+5. [Requirements] (https://github.com/rasmussaks/aken-ajalukku/wiki/Functional-requirements) 
+6. [Collaboration infrastructure] (https://github.com/rasmussaks/aken-ajalukku/wiki/_Continuous-Integration)
