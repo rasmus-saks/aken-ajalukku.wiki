@@ -50,9 +50,13 @@ Overall code quality is good. Some issues that we found are as follows.
 
 # Usability & acceptance
 1. First startup time is extremely long (see above, Code -> Performance issues -> 2). It is even possible to get an 'App Not Responding' notice 
+
     <img src="http://i.imgur.com/aWBkIT0.png" height="500"/>
+
 2. Some 'Related links' views do not have a title. For example, Ehitusseadustik §11 section (2) points 1) through 11) show the following view: 
+
     <img src="http://i.imgur.com/C9KaXvJ.png" height="500"/>
+
 3. Searching by abbreviations seems unintuitive. For example, it is unclear why 'EPS' matches 'Eesti Panga seadus' but 'EHS' does not match 'Eesti Haigekassa seadus'. The law's actual abbreviation ('HKS') is hidden from the user, which makes it more cumbersome to find the law. Some form of fuzzy searching might benefit in this regard.
 4. Searching from the middle of a law name does not work. For example, searching for 'Panga' does not yield 'Eesti Panga seadus'. Although we know this is not a requirement, it seems weird seeing as searching this way does work inside laws.
 5. The existence of xLaw information for any given point is not obvious from the user interface. The relevant user interaction currently leads to wild clicking of laws to find out if any of them has additional XLaw information. We recommend adding some sort of markers to relevant laws to prevent frustration and confusion.
