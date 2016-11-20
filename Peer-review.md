@@ -30,6 +30,7 @@ Overall code quality is good. Some issues that we found are as follows.
 
 ## Tests
 1. Compiling the tests produces a compiler error:
+
     ```
     [...]\app\src\androidTest\java\eu\xlaw\BrowsingTheLawTests.java:87: error: cannot find symbol
                     .check(ViewAssertions.matches(Matchers.withListSize(paragraphActivity.getParagraphElements().size())));
@@ -38,6 +39,7 @@ Overall code quality is good. Some issues that we found are as follows.
       location: variable paragraphActivity of type ParagraphActivity
     ```
 2. Commenting out that specific test makes the tests compile, but run with 2 failures:
+
     ```
     eu.xlaw.xLawTests > testIfCorrectXLawActivityOpens[Nexus_5_API_23(AVD) - 6.0] FAILED
             android.support.test.espresso.base.DefaultFailureHandler$AssertionFailedWithCauseError: 'with text: is "EPS | ¦1 | (5)"' doesn't match the selected view.
