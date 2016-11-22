@@ -12,4 +12,8 @@ perfectly on our machines. But on other machines (like Greenhouse's testing mach
 
 **Update 2 Nov 22:** Turns out there are some deeper issues with the tests. We took a build that worked perfectly: ![Successful build](http://i.imgur.com/tgW4dUI.png) and pressed **Restart build** to build it again with the *same exact code* and got a result of *tests failed*: ![Failed build](http://i.imgur.com/Z1IdHBG.png)
 
-Investigating the *logcat.log* file from the failed build's artifact, we found `E Google Maps Android API: Google Maps Android API v2 only supports devices with OpenGL ES 2.0 and above`, which suggests that at least on the second build, the emulator was run without GPU emulation (which should enable OpenGL).
+Investigating the *logcat.log* file from the failed build's artifact, we found 
+
+```E Google Maps Android API: Google Maps Android API v2 only supports devices with OpenGL ES 2.0 and above```
+
+This suggests that at least on the second build, the emulator was run without GPU emulation (which should enable OpenGL).
