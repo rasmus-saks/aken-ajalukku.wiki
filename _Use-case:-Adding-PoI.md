@@ -32,7 +32,8 @@ AF 2:
 1. Same as BF.
 2. Same as BF.
 3. The admin leaves one field blank.
-4. A warning message is displayed at the appropriate field.
+4. The admin tries to submit
+5. A warning message is displayed at the appropriate field.
 
 ## Postcondition
 PoI with the correct data has been added.
