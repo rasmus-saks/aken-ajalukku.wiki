@@ -1,4 +1,4 @@
-## Use Case description
+## Use case description
 Adding PoI
 
 ## Primary Actor
@@ -8,11 +8,11 @@ The admin
 The admin has opened the application
 
 ## Trigger
-Need to add new PoI
+The admin needs to add new PoI
 
 ## Basic flow (BF)
 1. Admin sees the main screen of the application containing two main categories
-2. Clicking on "Add new PoI" brings you to a new page
+2. Clicking on "Add new PoI" brings the admin to a new page
 3. On this page the admin:
  * adds title and description both in Estonian and English
  * sets latitude and longitude manually or on a map
