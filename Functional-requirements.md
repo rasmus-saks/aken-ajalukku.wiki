@@ -33,14 +33,18 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
 The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys. The content management system is not a priority and is considered nice to have by the client. If not implemented, the administrators can still manage content via a JSON file.
 
 ## Functional requirements
-1. The admin can add POIs
+1. The admin can add PoIs.
+
  * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-Case:-Adding-POI)
-2. The admin can edit POIs
+
+2. The admin can edit PoIs.
+
  * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-Editing-PoI)
 
-3. The admin can delete PoIs
+3. The admin can delete PoIs.
+
   * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-Deleting-PoI)
-2. The admin can group up multiple PoIs in an ordered list to create a journey
-3. The admin can add, edit and delete journeys
+
+4. The admin can add, edit and delete journeys
   * Deleting can be done from both the list of journeys and the individual journey detail screen
 
