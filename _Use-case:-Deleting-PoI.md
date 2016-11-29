@@ -1,0 +1,29 @@
+## Use case description
+Deleting a PoI.
+
+## Primary Actor
+The admin.
+
+## Precondition
+The admin has opened the application.
+There is an existing PoI.
+
+## Trigger
+The admin needs to delete an existing PoI
+
+## Basic flow (BF)
+
+1. Admin sees the main screen of the application containing two main categories.
+2. Clicking an existing PoI brings the admin to a new page.
+3. The admin presses 'Delete'.
+
+## Alternate flow (AF n)
+AF 1:
+
+1. Same as BF
+2. Same as BF
+3. The admin presses the browser "Back" button and returns to the previous menu.
+
+## Postcondition
+The correct PoI will be deleted.
+
