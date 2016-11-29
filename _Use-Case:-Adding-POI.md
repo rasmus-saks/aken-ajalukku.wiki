@@ -1,0 +1,33 @@
+## Use Case description
+Adding PoI
+
+## Primary Actor
+The admin
+
+## Precondition
+The admin has opened the application
+
+## Trigger
+Need to add new PoI
+
+## Basic Flow (BF)
+1. Admin sees the main screen of the application containing two main categories
+2. Clicking on "Add new PoI" brings you to a new page
+3. On this page the admin:
+ * adds title and description both in Estonian and English
+ * sets latitude and longitude manually or on a map
+ * adds video and image url
+3. The admin presses submit
+
+## Alternate flow (AF n)
+AF 1: The first three steps are the same as BF
+4. The admin presses the browser "Back" button and returns to the previous menu, clearing the fields
+
+AF 2: The first two steps are the same as BF
+3. The admin leaves one field blank
+4. A warning message is displayed at the appropriate field
+
+
+## Postcondition
+PoI with the correct data has been added
+
