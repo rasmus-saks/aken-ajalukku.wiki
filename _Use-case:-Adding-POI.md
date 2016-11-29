@@ -10,7 +10,7 @@ The admin has opened the application
 ## Trigger
 Need to add new PoI
 
-## Basic Flow (BF)
+## Basic flow (BF)
 1. Admin sees the main screen of the application containing two main categories
 2. Clicking on "Add new PoI" brings you to a new page
 3. On this page the admin:
