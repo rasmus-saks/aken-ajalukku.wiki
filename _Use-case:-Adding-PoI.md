@@ -22,13 +22,13 @@ The admin needs to add new PoI
 ## Alternate flow (AF n)
 AF 1: The first three steps are the same as BF
 
-4. The admin presses the browser "Back" button and returns to the previous menu, clearing the fields
+\4. The admin presses the browser "Back" button and returns to the previous menu, clearing the fields
 
 AF 2: The first two steps are the same as BF
 
-3. The admin leaves one field blank
+\3. The admin leaves one field blank
 
-4. A warning message is displayed at the appropriate field
+\4. A warning message is displayed at the appropriate field
 
 
 ## Postcondition
