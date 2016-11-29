@@ -36,11 +36,10 @@ The content management system (CMS) is a webapp meant for the administrators to 
 1. The admin can add POIs
  * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-Case:-Adding-POI)
 2. The admin can edit POIs
- *
+ * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-Editing-PoI)
 
 3. The admin can delete PoIs
-  * The admin can mark the location of a PoI on an interactive map
-  * Deleting can be done from both the list of PoIs and the individual PoI detail screen
+  * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-Deleting-PoI)
 2. The admin can group up multiple PoIs in an ordered list to create a journey
 3. The admin can add, edit and delete journeys
   * Deleting can be done from both the list of journeys and the individual journey detail screen
