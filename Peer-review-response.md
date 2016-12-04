@@ -1,3 +1,4 @@
+This is our response to [Chafity's peer review](https://github.com/kenigbolo/Chafity/wiki/Peer-review:-%22Aken-ajalukku%22) of our project.
 # Code review
 > There’s inconsistency in the amount of comments used throughout the code for example the class „JourneyAdapter“ is cluttered with comments having a comment even in front of return statement whereas class „JourneyFragment“ doesn’t have a single comment.
 
