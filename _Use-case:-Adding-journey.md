@@ -14,7 +14,7 @@ The admin needs to add new journey.
 1. Admin sees the main screen of the application containing two main categories.
 2. Clicking on "Add new Journey" brings the admin to a new page.
 3. On this page the admin:
-  * adds title and descriotion in both Estonian and English.
+  * adds title and description in both Estonian and English.
   * adds PoIs that will be in the journey.
     1. The admin moves the third PoI to the second position.
     2. The admin deletes the PoI they already included in the journey.
