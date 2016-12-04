@@ -8,7 +8,7 @@ In settings menu the user can choose between Estonian and English language.
 In the PlayStore the current size is 2.25 MB
 
 4. The user is able to visually discern if they are close enough to a PoI to view it in detail
-The markers in the application are different colour.
+The markers in the application are different colour and have a different icon on them. Real user tests confirm effectiveness here: [User Testing Notes](https://github.com/rasmussaks/aken-ajalukku/wiki/User-testing-notes) 
 
 5. Memory usage should not exceed 50 MB during normal usage
 
