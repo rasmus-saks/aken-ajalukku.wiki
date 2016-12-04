@@ -12,7 +12,7 @@ The admin needs to edit PoI.
 
 ## Basic flow (BF)
 1. Admin sees the main screen of the application containing two main categories.
-2. The "Point of Interest" category has at least one PoI.
+2. The "Point of Interest" category has at least one PoI. The name of the PoI is the English title.
 3. Clicking on PoI the admin wants to edit brings them to a new page.
 4. On this page the admin:
  * changes title and description both in Estonian and English.
