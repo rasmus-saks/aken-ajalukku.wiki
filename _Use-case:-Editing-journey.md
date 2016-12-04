@@ -5,7 +5,7 @@ Editing journey.
 The admin.
 
 ## Precondition
-The admin has opened the application.
+The admin has opened the application. There is an existing journey.
 
 ## Trigger
 The admin needs to edit a journey.
