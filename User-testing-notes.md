@@ -26,7 +26,7 @@ All of the people who pressed the PoI far marker pressed the button that results
 
 5 people felt that the "Start Journey" interaction was unexpected.
 
-10 people were very confused at the interaction when stopping the journey. (When stopping the journey, the screen essentially flickers for a moment and then displays the "start journey" screen which is almost identical). 
+10 people were very confused at the interaction when stopping the journey. (When stopping the journey, the screen essentially flickers for a moment and then displays the "start journey" screen which is almost identical, technically the stop journey button should be red, but this was postponed due to technical problems related to how button are colored in runtime). 
 
 3 people tried swiping down some drawer (this was an initially intended interaction we did not get to implement due to time constraints)
 
