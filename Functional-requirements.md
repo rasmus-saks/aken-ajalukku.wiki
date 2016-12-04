@@ -28,9 +28,9 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
     1. The user can cancel an ongoing journey.
     2. While on an ongoing journey, the journey map in the journey detailed view is replaced by the image of the next PoI on the journey.
 
-# Content management system (Nice to have)
+# Content management system
 
-The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys. The content management system is not a priority and is considered nice to have by the client. If not implemented, the administrators can still manage content via a JSON file.
+The content management system (CMS) is a webapp meant for the administrators to manage points of interest (PoIs) and journeys. The content management system was chosen as a priority by the client so we concentrated on it.
 
 ## Functional requirements
 1. The admin can add PoIs.
