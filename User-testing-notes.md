@@ -6,7 +6,7 @@ Disclaimer: It has to be noted that anyone working in the field of user experien
 
 As non-functional requirements only features a point of "The user is able to visually discern if they are close enough to a PoI to view it in detail" (NFR 4), we decided to run general user tests by observing 10 people using the app and  asking them to explain what is going on. 
 
-We did this as an exploratory process to gather information about the usability of the system. We did these tests with minimal interference so we would not influence the user to act in the expected fashion. Essentially, this was the [talk-aloud protocol](https://en.wikipedia.org/wiki/Think_aloud_protocol). When the people said something interesting, we asked them to elaborate in a neutral way (ex: "Hmm.. I see. Why is that?")
+We did this as an exploratory process to gather information about the usability of the system. We did these tests with minimal interference so we would not influence the user to act in the expected fashion. Essentially, this was the [talk-aloud protocol](https://en.wikipedia.org/wiki/Think_aloud_protocol). When the people said something interesting, we asked them to elaborate in an encouraging way (ex: "Hmm.. I see. Why is that?")
 
 After the test, we asked the user to explain why there were two different markers. 
 
