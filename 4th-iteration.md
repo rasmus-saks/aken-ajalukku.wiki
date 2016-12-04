@@ -4,4 +4,3 @@
 4. [Continuous Integration](https://github.com/rasmussaks/aken-ajalukku/wiki/_Continuous-Integration)
 5. [Non-functional requirements](https://github.com/rasmussaks/aken-ajalukku/wiki/Non-functional-requirements)
 6. [Peer review response] (https://github.com/rasmussaks/aken-ajalukku/wiki/Peer-review-response)
-7. Collaboration infrastructure
