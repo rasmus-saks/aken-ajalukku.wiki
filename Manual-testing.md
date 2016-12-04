@@ -1,4 +1,5 @@
 We used the following process to manually test our Android app on an emulator (Android 6.0):
+
 1. Reinstall the app.
 2. Launch the app.
 3. Ensure that all of the markers are visible on the map.
