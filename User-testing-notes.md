@@ -34,7 +34,9 @@ One person commented that the interface "looked like it was made by students". W
 
 One person tried pressing the android built-in back-button on the "start journey" screen and was surprised, when it brought them back to the map instead of sending them to the journey list. 
 
-When asked to later explain the difference between the two markers, all 10 successfully identified, that one marker is displayed when the point of interest is too far for the person to view it. 2 people mentioned that they found this limitation to be contrived, when asked to elaborate, one additionally mentioned that they understood this as some sort of decision to make the app more game-like.
+When asked to later explain the difference between the two markers, all 10 successfully identified, that one marker is displayed when the point of interest is too far for the person to view it. 
+
+2 people mentioned that they found this limitation to be contrived, when asked to elaborate, one mentioned that they understood this as some sort of decision to make the app more game-like, the other said that they felt frustrated by the artificial barrier and did not like it at all.
 
 
 ###Analysis
