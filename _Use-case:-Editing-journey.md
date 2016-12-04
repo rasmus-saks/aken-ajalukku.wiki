@@ -30,12 +30,14 @@ AF 1:
  4. Same as BF.
  5. Since this is the first time the admin tries to change data, the admin is asked for a username and password. The admin enters a username and password.
 
+AF 2:
+
  1. Same as BF.
  2. Same as BF.
  3. Same as BF.
  4. The admin presses the browser "Back" button and returns to the previous menu, clearing the fields.
 
-AF 2:
+AF 3:
 
  1. Same as BF.
  2. Same as BF.
@@ -43,7 +45,7 @@ AF 2:
  4. The admin tries to submit.
  5. A warning message is displayed at the appropriate field.
 
-AF 3:
+AF 4:
 
  1. Same as BF.
  2. Same as BF.
