@@ -11,6 +11,7 @@ In the PlayStore the current size is 2.25 MB
 The markers in the application are different colour.
 
 5. Memory usage should not exceed 50 MB during normal usage
+
 Starting a journey with two PoIs: ![](http://i.imgur.com/DQSP2r3.png)
 
 Starting a journey with twelve PoIs: ![](http://i.imgur.com/yYYQkUU.png)
