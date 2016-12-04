@@ -39,4 +39,4 @@ AF 3:
  6. The system asks for the username/password until the admin enters the right information
 
 ## Postcondition
-The correct journey has been deleted..
+The correct journey has been deleted.
