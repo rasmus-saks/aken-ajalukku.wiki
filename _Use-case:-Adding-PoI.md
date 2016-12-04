@@ -35,7 +35,8 @@ AF 2:
 4. The admin tries to submit
 5. A warning message is displayed at the appropriate field.
 
-AF 3: 
+AF 3:
+
 1. Same as BF.
 2. Same as BF. 
 3. Same as BF.
