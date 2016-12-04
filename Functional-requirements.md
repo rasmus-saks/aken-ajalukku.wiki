@@ -45,6 +45,11 @@ The content management system (CMS) is a webapp meant for the administrators to 
 
   * [Use case](https://github.com/rasmussaks/aken-ajalukku/wiki/_Use-case:-Deleting-PoI)
 
-4. The admin can add, edit and delete journeys
+4. The admin can add journeys.
+  * [Use case]
+
+5. The admin can edit journeys.
+
+6. The admin can delete journeys.
   * Deleting can be done from both the list of journeys and the individual journey detail screen
 
