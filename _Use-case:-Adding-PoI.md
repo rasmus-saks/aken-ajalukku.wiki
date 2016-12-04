@@ -42,6 +42,8 @@ AF 3:
 3. Same as BF.
 4. Same as BF.
 5. Since this is the first time the admin tries to change data, the admin is asked for a username and password. The admin enters a username and password.
+6. The admin enters the wrong username/password
+7. The system asks for the username/password until the admin enters the right information
 
 ## Postcondition
 PoI with the correct data has been added.
