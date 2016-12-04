@@ -5,7 +5,7 @@ Editing PoI.
 The admin.
 
 ## Precondition
-The admin has opened the application.
+The admin has opened the application. There is an existing PoI.
 
 ## Trigger
 The admin needs to edit PoI.
