@@ -4,7 +4,7 @@ Disclaimer: It has to be noted that anyone working in the field of user experien
 
 ###Description
 
-As non-functional requirements only features a point of "The user is able to visually discern if they are close enough to a PoI to view it in detail" (NF 5), we decided to run general user tests by observing 10 people using the app and  asking them to explain what is going on. 
+As non-functional requirements only features a point of "The user is able to visually discern if they are close enough to a PoI to view it in detail" (NFR 4), we decided to run general user tests by observing 10 people using the app and  asking them to explain what is going on. 
 
 We did this as an exploratory process to gather information about the usability of the system. We did these tests with minimal interference so we would not influence the user to act in the expected fashion. Essentially, this was the [talk-aloud protocol](https://en.wikipedia.org/wiki/Think_aloud_protocol). When the people said something interesting, we asked them to elaborate in a neutral way (ex: "Hmm.. I see. Why is that?")
 
@@ -34,7 +34,7 @@ One person commented that the interface "looked like it was made by students". W
 
 One person tried pressing the android built-in back-button on the "start journey" screen and was surprised, when it brought them back to the map instead of sending them to the journey list. 
 
-When asked to later explain the difference between the two markers, all 10 successfully identified, that one marker is displayed when the point of interest is too far for the person to view it. 2 people mentioned that they found this limitation to be contrived, when asked to elaborate, one additionally mentioned that they understood this as some sort of descision to make the app more game-like.
+When asked to later explain the difference between the two markers, all 10 successfully identified, that one marker is displayed when the point of interest is too far for the person to view it. 2 people mentioned that they found this limitation to be contrived, when asked to elaborate, one additionally mentioned that they understood this as some sort of decision to make the app more game-like.
 
 
 ###Analysis
