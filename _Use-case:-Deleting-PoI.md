@@ -34,5 +34,5 @@ AF 2:
 7. The system asks for the username/password until the admin enters the right information
 
 ## Postcondition
-The correct PoI will be deleted.
+The correct PoI has been deleted.
 
