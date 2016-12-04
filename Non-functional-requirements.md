@@ -12,9 +12,9 @@ The markers in the application are different colour.
 
 5. Memory usage should not exceed 50 MB during normal usage
 
-Starting a journey with two PoIs: ![](http://i.imgur.com/DQSP2r3.png)
+  [Starting a journey with two PoIs](http://i.imgur.com/DQSP2r3.png)
 
-Starting a journey with twelve PoIs: ![](http://i.imgur.com/yYYQkUU.png)
+  [Starting a journey with twelve PoIs](http://i.imgur.com/yYYQkUU.png)
 
 6. CPU should not exceed 25% over 5 seconds.
-See pictures abouve
+See pictures above
