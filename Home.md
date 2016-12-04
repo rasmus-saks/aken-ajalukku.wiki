@@ -3,7 +3,7 @@
 1. [1st iteration] (https://github.com/rasmussaks/aken-ajalukku/wiki/1st-iteration) 19 September
 2. [2nd iteration](https://github.com/rasmussaks/aken-ajalukku/wiki/2nd-iteration) 10 October
 3. [3rd iteration] (https://github.com/rasmussaks/aken-ajalukku/wiki/3rd-iteration) 7 November
-4. 4th iteration (https://github.com/rasmussaks/aken-ajalukku/wiki/4th-iteration) 5 December
+4. [4th iteration] (https://github.com/rasmussaks/aken-ajalukku/wiki/4th-iteration) 5 December
 
 ## Other deadlines
 
