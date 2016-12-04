@@ -1,4 +1,4 @@
-1. Release notes
+1. [Release notes](https://github.com/rasmussaks/aken-ajalukku/releases/tag/iteration-4)
 2. Build process - [App](https://github.com/rasmussaks/aken-ajalukku/tree/master/App#building), [CMS](https://github.com/rasmussaks/aken-ajalukku/tree/master/CMS#buildingrunning)
 3. Automated tests - [App](https://github.com/rasmussaks/aken-ajalukku/tree/master/App#testing), [CMS](https://github.com/rasmussaks/aken-ajalukku/tree/master/CMS#testing)
 4. [Continuous Integration](https://github.com/rasmussaks/aken-ajalukku/wiki/_Continuous-Integration)
