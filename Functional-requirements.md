@@ -14,7 +14,7 @@ to see points of interest (PoIs) on a map, navigate to them and view more detail
   6. The user can preload data about a PoI. This allows people to pre-download data in a wifi area.  (As simulated in [PoI(close)](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) when clicking on download icon) _This has not been implemented_
   7. The user can not access information about PoIs without an internet connection or preloaded data.
 3. The user can open a settings menu (Settings icon on [Main Map](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273178) that leads to [Settings](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273185))
-  1. In the settings menu, the user can enable WiFi-only downloads, change the app’s language and enable or disable notifications. Other settings will be added as they become necessary. ([Settings](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273185)) _This has not been implemented_
+  1. In the settings menu, the user can change the app’s language and enable or disable notifications. Other settings will be added as they become necessary. ([Settings](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273185))
 4. The user can see a list of journeys ([Journey Selection](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273175))
   1. The user can access a detailed view of any journey (Selecting a journey in [Journey Selection](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273175) leads to [Journey Start](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273176))
     1. The detailed view shows the length, title and a description ([Journey Start](https://projects.invisionapp.com/share/N68MZ2RA9#/screens/195273176))
