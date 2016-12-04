@@ -2,13 +2,13 @@ This document seeks to describe the design process and thoughts while making the
 
 
 #Initial sketches
-[Sketches]
+![Initial sketches 1](https://i.imgur.com/7kx2AHE.jpg)
 
-It started out with a few sketches trying to get a general feel for the way the app should work. The main initial inpiration was taken from Pokemon Go, as the client had referred to this as the main inspiration for their idea. 
+It started out with a few sketches trying to get a general feel for the way the app should work. The main initial inspiration was taken from Pokemon Go, as the client had referred to this as the main inspiration for their idea. Another big reference was Google Maps. 
 
 
 #Later sketches
-[More sketches]
+![Later sketches 1](https://i.imgur.com/JIWrQBL.jpg)
 
 From there, we produced a few sketches that started to demonstrate the "drawer" concept that we ended up using heavily to navigate through the map, journeys and PoIs. In-fact the only menu that is not consistent with the drawer design is our settings menu, which we found would benefit from a full-screen interaction in addition to being much simpler to implement and scale. 
 
@@ -16,6 +16,8 @@ The drawer concept is mainly justified by the fact, that in this way users never
  
 In the sketches above a few other concepts can be seen, which did not make it into production. We toyed with the idea of the button on the bottom acting as kind of a "handle" in which the drawer could be swiped up to be interacted with. Sadly we found that this would be heavily inconsistent because the drawer would also expand when pressing on a PoI. This would note intuitive at all, as the expanding drawer would have an inconsistent definition. In the end we decided to hide the entire drawer until it had to be displayed, as this interaction ensured consistency in interactions.
  
+![Clear sketches](https://i.imgur.com/vumzgZJ.jpg)
+
 The first InVision prototype was made out of the paper sketches. We found that this was an awful idea. We definitely don't for anyone else to ever do this. Paper prototypes are great, but not for use in InVision. 
 
 
